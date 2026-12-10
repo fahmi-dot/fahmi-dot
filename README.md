@@ -7,7 +7,7 @@
 Hi!<br>
 I'm a Bachelor of Computer Science, Yogyakarta Univesity of Technology<br>
 I'm a responsible person, careful, enthusiastic about learning new things, and has high curiosity to develop myself, hardworking and never give up<br>
-I'm interested in challenging things, programming, watching movies, reading, and ONE PIECE<br>
+I'm interested in challenging things, AI, automation, programming, watching movies, and ONE PIECE<br>
 
 
 # Website:
