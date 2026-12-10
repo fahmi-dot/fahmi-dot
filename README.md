@@ -4,7 +4,6 @@
 </div>
 
 # About Me:
-FYI, I've just understand and can use the Git version control system as of March 2025. So my activities here started from that day<br><br>
 Hi!<br>
 I'm a Bachelor of Computer Science, Yogyakarta Univesity of Technology<br>
 I'm a responsible person, careful, enthusiastic about learning new things, and has high curiosity to develop myself, hardworking and never give up<br>
